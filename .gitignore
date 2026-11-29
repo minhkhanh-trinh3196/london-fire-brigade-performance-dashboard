@@ -1,0 +1,14 @@
+# Power BI source files (not distributed)
+*.pbix
+*.pbit
+
+# Raw data files
+*.csv
+*.xlsx
+data/
+
+# Temporary and system files
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
