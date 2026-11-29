@@ -148,6 +148,8 @@ The report uses a **star schema** with two fact tables sharing conformed dimensi
 
 ## Dashboard Preview
 
+The full report is also available as a PDF: [London Fire Brigade Performance Dashboard (PDF)](reports/London_Fire_Brigade_Performance_Dashboard.pdf)
+
 ### Page 1 - Overview
 ![Overview](powerbi/01_overview.png)
 
@@ -163,11 +165,14 @@ The report uses a **star schema** with two fact tables sharing conformed dimensi
 
 ```
 london-fire-brigade-performance-dashboard/
+├── .gitignore
 ├── README.md
-└── powerbi/
-    ├── 01_overview.png
-    ├── 02_response_analysis.png
-    └── 03_cost_resource_analysis.png
+├── powerbi/
+│   ├── 01_overview.png
+│   ├── 02_response_analysis.png
+│   └── 03_cost_resource_analysis.png
+└── reports/
+    └── London_Fire_Brigade_Performance_Dashboard.pdf
 ```
 
 > The `.pbix` file is not distributed in this repository.
@@ -183,7 +188,7 @@ london-fire-brigade-performance-dashboard/
 - [x] Response Analysis page: attendance, turnout and travel time
 - [x] Cost & Resource Analysis page: notional cost and pump-hour efficiency
 - [x] Testing under All, single-year and borough filters
-- [x] Documentation and dashboard screenshots
+- [x] Documentation, dashboard screenshots and PDF report
 
 ---
 
