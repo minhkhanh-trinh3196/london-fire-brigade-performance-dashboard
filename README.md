@@ -159,6 +159,21 @@ The report uses a **star schema** with two fact tables sharing conformed dimensi
 
 ---
 
+## Repository Structure
+
+```
+london-fire-brigade-performance-dashboard/
+├── README.md
+└── powerbi/
+    ├── 01_overview.png
+    ├── 02_response_analysis.png
+    └── 03_cost_resource_analysis.png
+```
+
+> The `.pbix` file is not distributed in this repository.
+
+---
+
 ## Project Status - Completed
 
 - [x] Data import and cleaning in Power Query
@@ -178,21 +193,6 @@ The report uses a **star schema** with two fact tables sharing conformed dimensi
 - **Attendance time** reflects recorded timestamps and may be affected by data entry practices.
 - Delay reasons are only recorded for part of the mobilizations, so delay analysis covers recorded causes only.
 - The analysis is descriptive; it does not control for factors such as traffic volume, road network or station locations.
-
----
-
-## Repository Structure
-
-```
-london-fire-brigade-performance-dashboard/
-├── README.md
-└── powerbi/
-    ├── 01_overview.png
-    ├── 02_response_analysis.png
-    └── 03_cost_resource_analysis.png
-```
-
-> The `.pbix` file is not distributed in this repository.
 
 ---
 
